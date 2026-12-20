@@ -1,0 +1,1682 @@
+{
+  "prime-intellect/intellect-4": {
+    "bullets": "• Best for: Long-running recursive agentic coding work that requires structured reasoning and deep codebase exploration.\n• When to use: Pick this model when you need an open-weight reasoning model for extended tasks with a massive 1M token context at very low cost.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "meta/muse-glimmer-1.5": {
+    "bullets": "• Best for: Local multimodal agentic and coding workflows that run on a single consumer GPU.\n• When to use: Choose this open-weight model when you require local execution capabilities alongside a 1M token context window and massive output token limits.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "google/gemini-helium": {
+    "bullets": "• Best for: Complex reasoning tasks requiring function calling, JSON Schema outputs, Google Search, and diverse multimodal inputs.\n• When to use: Select this when you need advanced Google Search integration and multi-format support, and are willing to pay higher tier pricing.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "google/gemini-helium:batch": {
+    "bullets": "• Best for: Batch processing of complex reasoning tasks, function calling, and structured JSON Schema generation.\n• When to use: Use the batch variant to get standard Gemini Helium capabilities at a halved input and output price point.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "mistralai/mistral-5-flash": {
+    "bullets": "• Best for: Multimodal reasoning, coding, and agentic workloads needing a 1M-token context window at a very low price.\n• When to use: Pick this over more expensive alternatives when you need a cost-effective, open-weight reasoning model with image support.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "mistralai/mistral-5-nano": {
+    "bullets": "• Best for: Latency-sensitive reasoning, coding, and agentic workflows with text and image inputs.\n• When to use: Choose this when you need extremely low pricing and fast responses combined with a 1M-token context window.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "nex-agi/nex-ic": {
+    "bullets": "• Best for: Long-horizon agentic workflows driving circuit simulators and EDA tools for the semiconductor industry.\n• When to use: Pick this specialized model specifically when working on analog circuit design and EDA tool integration within a 262K context.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "deepseek/deepseek-v4.1-flash-1214": {
+    "bullets": "• Best for: Coding agents and computer use tasks requiring parallel tool calling to gather independent task results.\n• When to use: Choose this open-weight model for high-efficiency parallel tool execution across a 1M token context at very low input costs.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "deepseek/deepseek-v4.1-flash-1214:batch": {
+    "bullets": "• Best for: Parallel tool calling and gathering results from independent coding agent tasks.\n• When to use: Pick this when you need low-cost reasoning and massive context for batch agent workflows.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "deepseek/deepseek-v4.1-flash-1214:tee": {
+    "bullets": "• Best for: Executing parallel tool calls securely within trusted execution environments for coding agents.\n• When to use: Pick this when you require secure processing for parallel tool use despite higher pricing.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-6.3-astra": {
+    "bullets": "• Best for: Hardest agentic coding, frontend engineering, and complex multimodal professional software tasks.\n• When to use: Pick this flagship model when maximum reasoning power is needed for critical work, accepting higher costs.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-6.3-astra:batch": {
+    "bullets": "• Best for: Demanding agentic coding and frontend engineering tasks using batch processing capabilities.\n• When to use: Pick this when you want flagship OpenAI reasoning performance at reduced batch pricing.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "meta/muse-ember-1.1": {
+    "bullets": "• Best for: High-volume coding subtasks, document processing, and lightweight agent execution.\n• When to use: Pick this lightweight model for everyday high-volume coding tasks requiring multimodal inputs.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "qwen/qwen4-35b-a3b": {
+    "bullets": "• Best for: Tool-driven coding agents and long-running knowledge work with multimodal inputs.\n• When to use: Pick this extremely low-cost open-weight model for extensive context tasks on a budget.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "qwen/qwen4-35b-a3b:batch": {
+    "bullets": "• Best for: Tool-driven agents and long-running coding work requiring large context and batch processing.\n• When to use: Pick this when executing high-volume batch coding agents that need massive context affordably.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "qwen/qwen4-35b-a3b:tee": {
+    "bullets": "• Best for: Tool-driven coding agents and long-running knowledge work requiring trusted execution.\n• When to use: Pick this when running secure Qwen-based coding workflows with large context requirements.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "minimax/minimax-m4": {
+    "bullets": "• Best for: Demanding agentic workloads, including complex software engineering and long-horizon tasks.\n• When to use: Choose it when you need a flagship reasoning model with a 1M context size and multimodal capabilities for complex software tasks.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "z-ai/glm-5.4": {
+    "bullets": "• Best for: Generalized coding capabilities and tasks requiring native vision and enhanced reasoning.\n• When to use: Pick this open-weight reasoning model when you require native vision support and an expansive 1M context window for coding.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "amazon/ergo-1.0": {
+    "bullets": "• Best for: Enterprise agent and software development work requiring deep reasoning capabilities.\n• When to use: Select it when you want a standard open-weight reasoning model with a 1M context token limit for software development.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "amazon/ergo-1.0:batch": {
+    "bullets": "• Best for: Enterprise agent and software development work that benefits from batch processing.\n• When to use: Choose the batch variant to reduce input and output costs while leveraging the 1M context size for software tasks.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "amazon/ergo-1.0:tee": {
+    "bullets": "• Best for: Enterprise agent and software development work requiring secure trusted execution environments.\n• When to use: Pick the TEE variant when you need secure processing for enterprise software development with a 1M context size.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "stepfun/step-5": {
+    "bullets": "• Best for: Agentic work requiring sparse Mixture-of-Experts architecture and multimodal inputs.\n• When to use: Choose it when you need a flagship reasoning model supporting text, image, and video with a 1M context window.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "inclusionai/lingsante-3.1-air-vl": {
+    "bullets": "• Best for: Medical vision-language tasks handling text and up to 16 images.\n• When to use: Pick this low-cost model when processing medical vision inputs, scans, or lab photos with a 131K context window.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "inclusionai/ling-3.2-air": {
+    "bullets": "• Best for: Workflow automation, professional document understanding, and strong reasoning with computational efficiency.\n• When to use: Choose this open-weight multimodal model for cost-effective reasoning and document tasks requiring a 262K context window.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "upstage/solar-mini-4-5": {
+    "bullets": "• Best for: Upstage's compact mixture-of-experts model handles reasoning tasks effectively utilizing its 524K context window.\n• When to use: Pick this when you need a reasoning model with a large context window at a very low price point.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "upstage/solar-pro-4-contributor": {
+    "bullets": "• Best for: Handling reasoning tasks while allowing interaction data usage to improve the model architecture.\n• When to use: Choose this version of Solar Pro 4 to get the model at a lower rate in exchange for contributing interaction data.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "xiaomi/mimo-v2.6-flash-mopd": {
+    "bullets": "• Best for: Multimodal reasoning tasks requiring a massive 1M-token context window and native multimodal inputs like images, video, and audio.\n• When to use: Select this when you need extensive context handling and multimodal inputs for reasoning workloads at a moderate price.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "thinkingmachines/inkling-2-mini": {
+    "bullets": "• Best for: Open-weight multimodal reasoning tasks utilizing a 1M-token context window and a looped transformer architecture.\n• When to use: Use this when you want an open-weight reasoning model with massive context and very cheap input pricing.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "thinkingmachines/inkling-2-mini:tee": {
+    "bullets": "• Best for: Open-weight multimodal reasoning within a specialized TEE environment supporting a 264K context window.\n• When to use: Pick this specific TEE variant when you require secure execution environments despite a reduced context size and higher price.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "radixark/daisyrose-27b": {
+    "bullets": "• Best for: Long-horizon coding agent tasks trained purely via reinforcement learning without supervised fine-tuning.\n• When to use: Choose this open-weight reasoning model when tackling complex multi-step coding agent tasks requiring specialized RL training.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "google/gemini-4-neon": {
+    "bullets": "• Best for: Repository and terminal coding, web tasks, and agentic workflows utilizing a 1M-token context and multimodal capabilities.\n• When to use: Use this fast, mid-priced reasoning model when you need robust Google-backed coding capabilities and massive output limits.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "google/gemini-4-neon:batch": {
+    "bullets": "• Best for: Repository and terminal coding or agentic workflows using batch processing for lower costs.\n• When to use: Pick the batch variant when you want Google's Gemini 4 Neon capabilities at half the standard input and output price.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-6.2-astra-pro": {
+    "bullets": "• Best for: Delivering higher-quality responses on complex tasks using reasoning mode for challenging software engineering projects.\n• When to use: Pick it when you need top-tier reasoning capabilities for hard projects and are willing to pay for pro mode token usage.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-6.2-astra-pro:batch": {
+    "bullets": "• Best for: Handling complex engineering tasks with pro-level reasoning mode at a lower batch cost structure.\n• When to use: Choose this over standard pro mode when running asynchronous batch tasks to benefit from reduced input and output pricing.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-6.2-astra": {
+    "bullets": "• Best for: Tackling the hardest real-world engineering projects and scientific research requiring flagship reasoning models.\n• When to use: Select this flagship model when working on demanding tasks that need a massive context window and top-tier capabilities.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-6.2-astra:batch": {
+    "bullets": "• Best for: Executing large-scale flagship engineering projects and complex research using batch processing.\n• When to use: Use it instead of the standard flagship version when your workflow allows batch execution to save on input and output costs.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-6.2-sol-pro": {
+    "bullets": "• Best for: Providing higher-quality responses on complex tasks with reasoning mode enabled at a lower price point than Astra.\n• When to use: Pick this when you need advanced pro reasoning capabilities but want to keep input costs down to $2.0 per million tokens.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-6.2-sol-pro:batch": {
+    "bullets": "• Best for: Running complex tasks in pro reasoning mode using batch processing for maximum cost efficiency.\n• When to use: Choose this when you need pro-level reasoning for batch workloads at an economical input price of $1.0 per million tokens.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-6.2-sol": {
+    "bullets": "• Best for: Handling everyday software development work and versatile coding tasks efficiently with strong reasoning support.\n• When to use: Select this efficient model for general daily tasks when you want a balance of performance and lower pricing than the flagship Astra.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-6.2-sol:batch": {
+    "bullets": "• Best for: Executing everyday versatile coding and engineering work efficiently through batch processing.\n• When to use: Opt for this batch version when handling routine development tasks asynchronously to benefit from halved input and output prices.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "tencent/hy4-flash": {
+    "bullets": "• Best for: Cost-efficient code assistance and agent tasks with low latency.\n• When to use: Pick it over alternatives when you need an open-weight reasoning model with a 1M token context at a very low price.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "qwen/qwen4-max": {
+    "bullets": "• Best for: Multimodal agentic coding tasks requiring text, image, and video inputs with reasoning enabled by default.\n• When to use: Choose it when you need a powerful flagship model supporting massive 131K output tokens and a 1M-token context window.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "inclusionai/ling-3.2-flash": {
+    "bullets": "• Best for: Processing code tasks alongside up to 200 images per request using hybrid reasoning.\n• When to use: Select this when you need an affordable open-weight reasoning model with massive output token limits and multimodal image support.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "google/gemini-4-hydrogen": {
+    "bullets": "• Best for: High-throughput agentic workflows, coding, and multi-model routing with low latency and cost.\n• When to use: Use it when you need a high-efficiency Google workhorse supporting multi-modal inputs and a 1M-token context window.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "baidu/ernie-5.5-flash-preview": {
+    "bullets": "• Best for: Comprehensive coding, agentic capabilities, and deep research tasks.\n• When to use: Pick it when you want an open-weight reasoning model with a 1M-token context at an exceptionally low price point.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "baidu/ernie-light-dt-1.0-intl": {
+    "bullets": "• Best for: Text-based coding and complex reasoning utilizing Baidu Sparse Attention.\n• When to use: Choose this model when working with text-only workflows requiring a 1M-token context window and specialized sparse attention architecture.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "google/gemini-4-carbon": {
+    "bullets": "• Best for: Complex reasoning, advanced coding, and comprehensive multimodal agentic work.\n• When to use: Select this frontier model when your complex coding tasks justify a higher price for top-tier reasoning and massive context handling.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "thinkingmachines/inkling-2-small": {
+    "bullets": "• Best for: Cost-effective multimodal reasoning and coding tasks using a mixture-of-experts architecture.\n• When to use: Pick it when you need an open-weight reasoning model with a 1M-token context and very low input-output pricing.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "anthropic/claude-fable-5.2": {
+    "bullets": "• Best for: Demanding technical work, complex coding tasks, advanced reasoning, and vision-based development challenges.\n• When to use: Pick this when you need Anthropic's most capable model for otherwise-infeasible tasks and can afford higher pricing.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "meta/muse-ember": {
+    "bullets": "• Best for: Complex reasoning execution, repetitive agent work, tool calls, coding agent subtasks, and routing.\n• When to use: Choose this when you need an efficient, highly cost-effective model with a massive context window for agent subtasks.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "anthropic/claude-mythos-5.2": {
+    "bullets": "• Best for: Defensive cybersecurity tasks and demanding technical work requiring advanced reasoning and vision.\n• When to use: Pick this when your organization is verified through official programs like the Cyber Verification Program for specialized defensive tasks.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "liquid/lfm-3-1.7b": {
+    "bullets": "• Best for: Agents, tool calling, and generating structured outputs using a compact 1.7B-parameter architecture.\n• When to use: Choose this when you need an ultra-low-cost, open-weight reasoning model with a 256K context for lightweight agent tasks.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "kt/midm-k-3.0-pro": {
+    "bullets": "• Best for: Complex reasoning tasks leveraging a Mixture-of-Experts architecture with 120B total parameters.\n• When to use: Pick this when you need a specialized hybrid MoE reasoning model with a moderate context size and low pricing.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "tencent/hy4": {
+    "bullets": "• Best for: Agentic capabilities and wide-ranging long-horizon, real-world productivity tasks.\n• When to use: Choose this when you need strong long-horizon agent performance with a 1M+ context window at a modest price point.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "aion-labs/aion-3.5-mini": {
+    "bullets": "• Best for: Multi-model roleplaying and storytelling tasks with a larger context window.\n• When to use: Choose this over Aion 3.5 when you need a lower-cost reasoning model for storytelling with 262K context tokens.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "aion-labs/aion-3.5": {
+    "bullets": "• Best for: Collaborative multi-model generation for complex roleplaying and storytelling narratives.\n• When to use: Choose this when you need higher-tier storytelling capabilities and reasoning with a large 262K context window, despite higher pricing.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "aion-labs/aion-3.0-mini": {
+    "bullets": "• Best for: DeepSeek-based multi-model roleplaying and storytelling at a lower cost.\n• When to use: Choose this when you want a reasoning model based on the DeepSeek family with a 131K context window.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "aion-labs/aion-3.0": {
+    "bullets": "• Best for: GLM-based collaborative roleplaying and storytelling generation.\n• When to use: Choose this when working on narrative tasks requiring GLM reasoning capabilities within a 131K context window.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "aion-labs/aion-2.0": {
+    "bullets": "• Best for: Introducing tension, crises, and conflict into immersive stories.\n• When to use: Choose this DeepSeek V3.2 variant when you specifically need engaging narrative conflict at a moderate price with a 131K context.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "aion-labs/aion-rp-llama-3.1-8b": {
+    "bullets": "• Best for: Character evaluation and roleplaying tasks using an open-weight Llama model.\n• When to use: Choose this when you require an open-weight, non-reasoning model specialized in character interactions within a 32K context.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "amazon/nova-2-lite-v1": {
+    "bullets": "• Best for: Everyday multimodal reasoning workloads processing text, images, videos, and files.\n• When to use: Choose this when you need a cost-effective reasoning model with a massive 1M context window.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "amazon/nova-lite-v1": {
+    "bullets": "• Best for: Fast processing of image, video, and text inputs at a very low cost.\n• When to use: Choose this when you need inexpensive multimodal processing with a 300K context and do not require advanced reasoning.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "amazon/nova-micro-v1": {
+    "bullets": "• Best for: Lowest latency text-only responses at a minimal cost.\n• When to use: Choose this when you need fast, text-only generation on a budget with a 128K context window.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "amazon/nova-pro-v1": {
+    "bullets": "• Best for: Balancing accuracy, speed, and cost for diverse multimodal tasks.\n• When to use: Choose this when you need a capable non-reasoning multimodal model with a 300K context window.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "anthropic/claude-mythos-5": {
+    "bullets": "• Best for: Defensive cybersecurity tasks for verified organizations.\n• When to use: Choose this specialized reasoning model only if your organization is verified through Anthropic's cybersecurity programs.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "anthropic/claude-mythos-5.1": {
+    "bullets": "• Best for: Defensive cybersecurity analysis for verified institutions.\n• When to use: Choose this upgraded cybersecurity model when your verified organization requires advanced reasoning and a 1M context.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "anthropic/claude-haiku-5.5": {
+    "bullets": "• Best for: High-volume, cost-sensitive work like summarization, subagents, and computer use.\n• When to use: Choose this small, fast reasoning model when you want low-cost execution with a 1M context window.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "anthropic/claude-sonnet-5.5": {
+    "bullets": "• Best for: Building features, fixing bugs, and well-scoped everyday coding work.\n• When to use: Choose this when you need strong everyday reasoning and coding capabilities with a 1M context window.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "anthropic/claude-opus-5.5": {
+    "bullets": "• Best for: Demanding reasoning, coding, and multi-step changes in large codebases.\n• When to use: Choose this flagship agentic model when tackling complex, long-horizon development tasks requiring top-tier reasoning.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "anthropic/claude-fable-5.1": {
+    "bullets": "• Best for: Agentic coding, long-running agentic workflows, long code refactors, front-end, and visual tasks.\n• When to use: Use when you need massive 1M context capacity for complex front-end or visual refactoring workflows.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "anthropic/claude-opus-5": {
+    "bullets": "• Best for: Demanding reasoning, end-to-end software tasks, code review, bug finding, and visual analysis.\n• When to use: Choose for complex, demanding agentic tasks requiring deep reasoning and a 1M token context window.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "anthropic/claude-sonnet-5": {
+    "bullets": "• Best for: Frontier performance across coding, agents, and professional tasks with adaptive thinking.\n• When to use: Pick when you need a balance of frontier coding capabilities, adjustable reasoning levels, and 1M context.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "anthropic/claude-fable-5": {
+    "bullets": "• Best for: Autonomous knowledge work and coding tasks requiring text, image, and file inputs.\n• When to use: Use when running autonomous workflows that benefit from a 1M context size and reasoning capabilities.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "anthropic/claude-opus-4.8": {
+    "bullets": "• Best for: General reasoning, coding, and handling text, image, and file inputs.\n• When to use: Choose when you need the most capable Opus family model with a 1M-token context window.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "anthropic/claude-opus-4.7": {
+    "bullets": "• Best for: Long-running, asynchronous agents, coding, and complex agentic workflows.\n• When to use: Pick for asynchronous tasks and extended multi-step coding projects utilizing its 1M token context.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "anthropic/claude-sonnet-4.6": {
+    "bullets": "• Best for: Iterative development, complex codebase navigation, and end-to-end project management.\n• When to use: Use when navigating large codebases with a 1M context size at a lower price than Opus.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "anthropic/claude-opus-4.6": {
+    "bullets": "• Best for: Coding and long-running professional tasks operating across entire workflows rather than single prompts.\n• When to use: Choose when executing comprehensive, end-to-end software workflows requiring deep context and reasoning.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "anthropic/claude-opus-4.5": {
+    "bullets": "• Best for: Complex software engineering, agentic workflows, and long-horizon computer use with strong multimodal capabilities.\n• When to use: Pick when tackling complex software tasks within a 200k context limit and reasoning support.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "anthropic/claude-haiku-4.5": {
+    "bullets": "• Best for: Fast and efficient execution of tasks at a fraction of the cost and latency.\n• When to use: Choose when you need high-speed, cost-effective agent tasks within a 200k context size.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "anthropic/claude-sonnet-4.5": {
+    "bullets": "• Best for: Real-world agents and coding workflows with state-of-the-art performance on benchmarks like SWE-bench Verified.\n• When to use: Use for high-performance software engineering tasks requiring a 1M context and advanced reasoning.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "anthropic/claude-opus-4.1": {
+    "bullets": "• Best for: Coding, reasoning, and agentic tasks with improved benchmark performance.\n• When to use: Pick when working with a 200k context window and requiring strong legacy Opus reasoning capabilities.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "bytedance/ui-tars-1.5-7b": {
+    "bullets": "• Best for: GUI-based environments including desktop interfaces, web browsers, mobile systems, and games.\n• When to use: Choose for multimodal vision-language agent tasks interacting directly with user interfaces at a low price.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "bytedance-seed/seed-2-1-turbo": {
+    "bullets": "• Best for: Coding, long-horizon agent workflows, end-to-end software delivery, and multi-step task execution.\n• When to use: Pick for multi-step software tasks needing visual and video inputs with a 262k context size.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "bytedance-seed/seed-2.0-lite": {
+    "bullets": "• Best for: Multimodal and agent capabilities with noticeably lower latency for production workloads.\n• When to use: Use as a cost-efficient default choice for general production workloads and multimodal agent workflows.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "bytedance-seed/seed-2.0-mini": {
+    "bullets": "• Best for: Latency-sensitive and cost-sensitive coding tasks requiring multimodal understanding and flexible reasoning modes.\n• When to use: Pick it for high-concurrency tasks needing a large 256k context and low pricing ($0.10 input).",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "cognitivecomputations/dolphin-mistral-24b-venice-edition": {
+    "bullets": "• Best for: Uncensored instruction tuning and general development tasks requiring a fine-tuned Mistral model.\n• When to use: Choose this open-weight model when you specifically need an uncensored assistant within a 128k context.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "cohere/command-a-plus": {
+    "bullets": "• Best for: Enterprise agentic workflows with strict tool schemas, text/image inputs, and structured outputs.\n• When to use: Use it when you need native tool calling and strong reasoning within a 192k context.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "cohere/command-a": {
+    "bullets": "• Best for: Agentic, multilingual, and coding use cases across an open-weights 256k context window.\n• When to use: Select it when you require strong multilingual and coding performance over a large context.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "cohere/command-r7b-12-2024": {
+    "bullets": "• Best for: RAG, tool use, and agent tasks requiring complex reasoning in a small, fast model.\n• When to use: Pick it for extremely low-cost agent work ($0.0375 input) that fits within a 128k context.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "cohere/command-r-08-2024": {
+    "bullets": "• Best for: Multilingual retrieval-augmented generation (RAG), math, code, and reasoning tasks.\n• When to use: Choose it for affordable tool use and coding workflows requiring a 128k context window.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "cohere/command-r-plus-08-2024": {
+    "bullets": "• Best for: High-throughput agent and reasoning workflows with reduced latencies compared to older versions.\n• When to use: Use it when you need faster response times for complex agent tasks within a 128k context.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "deepseek/deepseek-v4.1-flash-1017": {
+    "bullets": "• Best for: Fast sparse mixture-of-expert reasoning, text, and image understanding over a massive context.\n• When to use: Pick it for ultra-low cost ($0.098 input) reasoning tasks needing a 1M token context window.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "deepseek/deepseek-v4.1-flash": {
+    "bullets": "• Best for: Causal Encoder-Decoder architecture tasks supporting massive outputs and multimodal context.\n• When to use: Select this for extremely cheap ($0.05 input), massive-context reasoning and agent workflows.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "deepseek/deepseek-v4-flash-vision-exp": {
+    "bullets": "• Best for: Experimental vision-enabled tasks combined with strong text and agent capabilities.\n• When to use: Use it when your coding agent needs to process images alongside text over a 1M context.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "deepseek/deepseek-v4-pro-0813": {
+    "bullets": "• Best for: Large-scale mixture-of-experts general reasoning and advanced coding tasks.\n• When to use: Choose this GA release for heavy-duty reasoning across a 1M context at moderate pricing.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "deepseek/deepseek-v4-flash-0731": {
+    "bullets": "• Best for: Coding, reasoning, and agent workflows using a sparse mixture-of-experts architecture.\n• When to use: Pick it for cost-effective agent execution requiring a 1M token context window.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "deepseek/deepseek-v4-pro": {
+    "bullets": "• Best for: Advanced reasoning and coding requiring a massive 1.6T parameter mixture-of-experts model.\n• When to use: Select it for complex reasoning challenges that benefit from a 1M token context.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "deepseek/deepseek-v4-flash": {
+    "bullets": "• Best for: Fast inference efficiency across a 1M token context window for coding and reasoning.\n• When to use: Use it when you need fast, economical mixture-of-experts processing with a massive context size.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "deepseek/deepseek-v3.2": {
+    "bullets": "• Best for: Harmonizing computational efficiency with strong reasoning and agentic tool-use via sparse attention.\n• When to use: Pick it for efficient tool-use and reasoning tasks within a 163k context window.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "deepseek/deepseek-v3.2-exp": {
+    "bullets": "• Best for: Experimental sparse attention mechanism for efficient reasoning workflows.\n• When to use: Pick this model when you want an intermediate open-weight reasoning model with sparse attention at low input pricing.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "deepseek/deepseek-v3.1-terminus": {
+    "bullets": "• Best for: Optimized language consistency and enhanced coding agent capabilities.\n• When to use: Choose this when you need improved agent stability over base versions and require an open-weight reasoning model.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "deepseek/deepseek-r1-0528": {
+    "bullets": "• Best for: Complex reasoning tasks with open-source fully exposed reasoning tokens.\n• When to use: Pick this when you want o1-level performance with open reasoning tokens and can accept a 32k output token limit.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "deepseek/deepseek-chat-v3-0324": {
+    "bullets": "• Best for: Mixture-of-experts general chat and instruction following.\n• When to use: Use this as a non-reasoning flagship model when you need strong instruction following at very low input costs.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "deepseek/deepseek-chat": {
+    "bullets": "• Best for: General code generation and instruction following trained on extensive tokens.\n• When to use: Pick this standard non-reasoning model for general coding assistance when you want low-cost, reliable performance.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "elorian/glimpse": {
+    "bullets": "• Best for: Direct visual reasoning over images and video inputs.\n• When to use: Choose this when your coding agent needs to analyze visual UI assets, images, or videos directly with multimodal reasoning.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "fireworks/ember-1": {
+    "bullets": "• Best for: Short reasoning traces designed to make every token go further efficiently.\n• When to use: Pick this when you need a massive 1M context window with concise reasoning steps, despite higher output pricing.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "google/gemini-4-argon": {
+    "bullets": "• Best for: Complex software engineering and autonomous multi-step agents.\n• When to use: Choose this flagship Google model when you need top-tier reasoning and massive context handling for demanding enterprise codebases.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "google/gemini-3.8-flash": {
+    "bullets": "• Best for: Advanced multi-step reasoning and software engineering tasks at flash speeds.\n• When to use: Pick this when you need significant intelligence gains over previous flash models with a 1M token context.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "google/gemini-3.7-flash": {
+    "bullets": "• Best for: Fast agentic workflows and reliable multi-step coding execution.\n• When to use: Select this when responsive performance and multimodal capabilities are needed across a large 1M context window.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "google/gemini-3.6-flash": {
+    "bullets": "• Best for: Web and app development with polished outputs and fewer unnecessary edits.\n• When to use: Choose this high-efficiency model when you want to minimize redundant code edits during agentic workflows.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "google/gemini-3.5-flash-lite": {
+    "bullets": "• Best for: Focused tasks executed by subagents within complex workflows.\n• When to use: Pick this lightweight efficiency model for specific subagent tasks to save costs inside multi-agent coding architectures.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "google/gemini-3.5-flash": {
+    "bullets": "• Best for: Near-Pro level coding proficiency and parallel agentic execution.\n• When to use: Use this when you want high-tier coding performance and speed without paying full Pro-tier costs.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "google/gemini-3.1-flash-lite": {
+    "bullets": "• Best for: Low-latency, high-volume lightweight agentic workloads across multiple modalities.\n• When to use: Pick this when you need maximum efficiency and low input costs for high-volume automated processing tasks.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "google/gemma-4-26b-a4b-it": {
+    "bullets": "• Best for: Efficient instruction-tuned reasoning tasks using a mixture-of-experts approach with text, image, and video inputs.\n• When to use: Choose this when you need open-weight multimodal reasoning on a budget with a large 256K context window.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "google/gemma-4-26b-a4b-it:free": {
+    "bullets": "• Best for: Free multimodal instruction-tuned reasoning tasks and experimentation using a mixture-of-experts model structure.\n• When to use: Choose this free option when you want zero-cost multimodal reasoning over a 256K context without paying per token.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "google/gemma-4-31b-it": {
+    "bullets": "• Best for: Dense multimodal reasoning, native function calling, and complex instruction-following over a 256K context window.\n• When to use: Choose this over smaller or MoE alternatives when you require a dense 30.7B parameter model with configurable thinking mode.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "google/gemma-4-31b-it:free": {
+    "bullets": "• Best for: Free dense multimodal reasoning, native function calling, and structured output generation.\n• When to use: Choose this free dense model when you want high-quality multimodal reasoning with a large context at zero cost.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "google/gemini-3.1-flash-lite-preview": {
+    "bullets": "• Best for: High-volume, high-efficiency tasks requiring broad modality support and low latency across a 1M token context.\n• When to use: Choose this when you need fast, economical high-volume execution that approaches Gemini 2.5 Flash performance.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "google/gemini-3.1-pro-preview-customtools": {
+    "bullets": "• Best for: Precise tool selection and preventing the overuse of general bash tools in complex agentic workflows.\n• When to use: Choose this specialized variant when your agent frequently misuses general tools and needs optimized third-party tool integration.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "google/gemini-3.1-pro-preview": {
+    "bullets": "• Best for: Advanced software engineering, enhanced agentic reliability, and complex reasoning across a 1M token context window.\n• When to use: Choose this frontier reasoning model when you need top-tier coding performance and reliable agentic workflows.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "google/gemini-3-flash-preview": {
+    "bullets": "• Best for: High-speed, high-value thinking, multi-turn chat, and coding assistance in agentic workflows with a 1M context.\n• When to use: Choose this when you need near-pro level reasoning speed and tool handling at a moderate cost.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "google/gemini-2.5-flash-lite": {
+    "bullets": "• Best for: Ultra-low latency, cost-efficient lightweight reasoning, and high throughput across a massive 1M context window.\n• When to use: Choose this when price and speed are top priorities for high-throughput multimodal tasks requiring basic reasoning.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "google/gemini-2.5-pro-preview": {
+    "bullets": "• Best for: Advanced reasoning, heavy coding tasks, mathematics, and scientific analysis using thinking capabilities.\n• When to use: Choose this when tackling deeply complex coding problems that benefit from extended reasoning steps and a 1M context.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "google/gemma-3-4b-it": {
+    "bullets": "• Best for: Lightweight vision-language tasks, multilingual chat, and general text generation within a 128k context.\n• When to use: Choose this ultra-cheap, small open-weight model when resources are extremely constrained and deep reasoning isn't required.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "google/gemma-3-12b-it": {
+    "bullets": "• Best for: Balanced multilingual chat, vision-language processing, and general coding tasks with a 128k context window.\n• When to use: Choose this mid-sized open model when you need better capabilities than a 4B model while keeping inference costs low.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "google/gemma-3-27b-it": {
+    "bullets": "• Best for: Open-weight multilingual processing, vision-language tasks, and improved math or reasoning capabilities.\n• When to use: Choose this larger open model when you need strong local-quality performance and a 128k context without a reasoning model.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "google/gemma-2-27b-it": {
+    "bullets": "• Best for: General text generation and instruction-following derived from early Gemini research.\n• When to use: Choose this older open model only if specific legacy pipelines require it, keeping its tight 8k context in mind.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "gryphe/mythomax-l2-13b": {
+    "bullets": "• Best for: Rich descriptions, creative writing, and roleplay based on Llama 2 13B architecture.\n• When to use: Choose this for creative text generation tasks where a narrow 4k context limit is sufficient.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "ibm-granite/granite-4.2-8b": {
+    "bullets": "• Best for: Multi-step reasoning, mathematics, code generation, and multilingual dialogue for agentic workflows.\n• When to use: Use when you need an affordable open-weight reasoning model supporting a 131k context window at low input pricing.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "inclusionai/ling-3.1-flash": {
+    "bullets": "• Best for: Hybrid reasoning and agentic tasks requiring a massive context window of over 1 million tokens.\n• When to use: Choose this when working with extremely large codebases that demand deep reasoning capabilities and high token limits.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "inclusionai/ling-3.0-flash": {
+    "bullets": "• Best for: Token-efficient and production-scale agentic inference with Mixture-of-Experts architecture.\n• When to use: Pick this alternative when you need high-volume, cost-effective agent tasks with a moderate 262k context window.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "inference-net/schematron-v2-turbo": {
+    "bullets": "• Best for: High-throughput HTML-to-JSON data extraction workloads using structured JSON schemas.\n• When to use: Use this 3B model when maximum throughput and low cost are prioritized over complex reasoning tasks.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "inference-net/schematron-v2-small": {
+    "bullets": "• Best for: Extraction quality for complex schemas and long HTML pages.\n• When to use: Choose this over the turbo version when handling intricate extraction structures that require higher accuracy on long pages.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "juice/juice-1": {
+    "bullets": "• Best for: Generating complete page designs from text descriptions and reference images like screenshots or logos.\n• When to use: Pick this when you need specialized frontend page generation using visual design inputs despite its higher pricing.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "liquid/lfm-3-1.7b:free": {
+    "bullets": "• Best for: Compact agent tasks, tool calling, and structured outputs with pre-answer reasoning.\n• When to use: Use this completely free 1.7B model when you need a large 256K context for basic tool-calling agents without spending money.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "liquid/lfm-2.5-24b-a2b": {
+    "bullets": "• Best for: Mixture-of-experts reasoning tailored for agents that actively call tools.\n• When to use: Select this when building tool-heavy agents that benefit from pre-answer reasoning within a 128k context window.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "meta/muse-spark-open": {
+    "bullets": "• Best for: Coding-optimized agentic workflows, high first-attempt accuracy, reliable tool calling, and codebase understanding.\n• When to use: Choose this open-weight model when you need deep repository awareness and multimodal capabilities across a 1M-token context.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "meta/muse-wonder": {
+    "bullets": "• Best for: Complex personal and professional frontier agentic tasks handling text, images, video, audio, and PDF documents.\n• When to use: Pick this top-tier model when handling advanced multimodal reasoning tasks where budget is secondary to capability.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "meta/muse-spark-1.3": {
+    "bullets": "• Best for: Long-running agentic, multi-agent, and coding workflows tracking information across extended tasks.\n• When to use: Use this multimodal reasoning model when managing long-horizon coding projects requiring persistent context up to 1M tokens.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "meta/muse-glimmer-30b": {
+    "bullets": "• Best for: Autonomous agents running on consumer hardware for long-horizon tasks.\n• When to use: Select this distilled open-weight multimodal model when you want robust reasoning locally or on consumer hardware with a 131k context.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "meta/muse-spark-1.2": {
+    "bullets": "• Best for: Complex agentic tasks leveraging a 1M-token context window with text, image, video, and PDF support.\n• When to use: Choose this version when your multimodal agentic workflows require broad document ingestion and extensive context length.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "meta/muse-spark-1.1": {
+    "bullets": "• Best for: Multimodal reasoning tasks integrating text, images, video, and PDF documents.\n• When to use: Pick this model for standard multimodal agentic pipelines requiring a 1M-token context and reliable reasoning.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "meta-llama/llama-guard-4-12b": {
+    "bullets": "• Best for: Content safety classification for text and images.\n• When to use: Use this specialized model specifically when you need to audit or classify safety violations in LLM inputs and outputs.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "meta-llama/llama-4-maverick": {
+    "bullets": "• Best for: Multimodal coding tasks and high-capacity reasoning using text and images with a 524,288 token context window.\n• When to use: Choose this when you need moderate pricing ($0.35/M input) combined with massive context and multimodal support.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "meta-llama/llama-4-scout": {
+    "bullets": "• Best for: Processing massive codebases and multimodal inputs with a very large 1,310,720 token context window.\n• When to use: Pick this for extremely large repository analysis where low input costs ($0.10/M) are critical.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "meta-llama/llama-3.3-70b-instruct": {
+    "bullets": "• Best for: General text-based programming, code generation, and instruction following using a 70B parameter model.\n• When to use: Use when you require a robust text-only model within a standard 131,072 token context window.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "meta-llama/llama-3.2-3b-instruct": {
+    "bullets": "• Best for: Lightweight dialogue generation, summarization, and quick natural language processing tasks.\n• When to use: Select this when you want ultra-low input pricing ($0.05/M) for less complex tasks.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "meta-llama/llama-3.1-70b-instruct": {
+    "bullets": "• Best for: High-quality dialogue use cases and general-purpose instruction tasks.\n• When to use: Opt for this when you specifically prefer the Llama 3.1 70B architecture for standard text tasks.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "meta-llama/llama-3.1-8b-instruct": {
+    "bullets": "• Best for: Fast and efficient text generation and everyday coding assistance.\n• When to use: Use this when you need a fast, budget-friendly option with low pricing ($0.05/M input).",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "microsoft/phi-4": {
+    "bullets": "• Best for: Complex reasoning tasks in environments with limited memory or where quick responses are required.\n• When to use: Choose this for fast, low-cost ($0.07/M input) execution when working within a smaller 16,384 token context.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "minimax/minimax-m3.1-flash": {
+    "bullets": "• Best for: Complex agentic tasks, coding, and cybersecurity workflows with multimodal support.\n• When to use: Pick this when you need reasoning capabilities paired with a massive 1M token context at a very low cost ($0.075/M).",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "minimax/minimax-m3": {
+    "bullets": "• Best for: Long-horizon agentic work and coding across text, image, and video inputs.\n• When to use: Use this for extensive multi-modal agent workflows requiring a 1M token context window.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "minimax/minimax-m2.7": {
+    "bullets": "• Best for: Autonomous, real-world productivity and continuous improvement via multi-agent capabilities.\n• When to use: Select this when you need specialized reasoning models with a 196,608 token context for agentic workflows.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "minimax/minimax-m2.5": {
+    "bullets": "• Best for: Real-world digital working environments and advanced coding expertise.\n• When to use: Choose this when working on targeted coding tasks within a 65,536 token context window.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "mistralai/pixtral-large-2502": {
+    "bullets": "• Best for: Processing documents, charts, and natural images alongside text for advanced multimodal tasks.\n• When to use: Pick this when you need premium multimodal Mistral intelligence within a 128,000 token context.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "mistralai/mistral-large-4-0": {
+    "bullets": "• Best for: Frontier multimodal reasoning, coding, and complex agentic workloads.\n• When to use: Use this when you need top-tier reasoning capabilities and a 1M token context window at a moderate price.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "mistralai/mistral-medium-3-5": {
+    "bullets": "• Best for: Agentic workflows, coding, and complex instruction-following using text, image, and file inputs.\n• When to use: Select this when you need a dense 128B reasoning model with file input support and a 262,144 token context.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "mistralai/mistral-small-2603": {
+    "bullets": "• Best for: Unified reasoning, coding, and multimodal tasks using text and image inputs.\n• When to use: Choose this when you want Mistral reasoning capabilities at a lower price point ($0.15/M input) with a 262,144 token context.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "mistralai/ministral-14b-2512": {
+    "bullets": "• Best for: Delivering frontier-level capabilities and performance comparable to larger models in an efficient 14B parameter size with vision support.\n• When to use: Pick it when you need high-performance coding and vision capabilities with a massive context window without paying top-tier pricing.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "mistralai/ministral-8b-2512": {
+    "bullets": "• Best for: Handling balanced, efficient tiny language model tasks with vision capabilities built into an 8B parameter footprint.\n• When to use: Choose this when you need an affordable, lightweight model with a large context size for quick, everyday coding tasks.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "mistralai/ministral-3b-2512": {
+    "bullets": "• Best for: Running ultra-efficient tiny language model tasks with vision capabilities in the smallest 3B footprint.\n• When to use: Select this when you prioritize maximum speed and minimal cost for basic coding assistance within a moderate context window.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "mistralai/mistral-large-2512": {
+    "bullets": "• Best for: Complex agentic coding, multi-modal tasks, and advanced file processing using a sparse mixture-of-experts architecture.\n• When to use: Use this when you need Mistral's most capable model for difficult coding problems and are willing to pay higher output prices.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "mistralai/voxtral-small-24b-2507": {
+    "bullets": "• Best for: State-of-the-art speech transcription, audio translation, and audio understanding alongside robust text performance.\n• When to use: Pick this when your coding workflow involves processing audio inputs alongside standard text files at a very low cost.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "mistralai/codestral-2508": {
+    "bullets": "• Best for: Low-latency, high-frequency coding tasks like fill-in-the-middle, code correction, and automated test generation.\n• When to use: Choose this for dedicated code completion tasks where speed and specialized coding specialization outweigh extremely large context windows.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "mistralai/mistral-small-3.2-24b-instruct": {
+    "bullets": "• Best for: Precise instruction following, reducing repetition, and executing improved function calling for agent tasks.\n• When to use: Pick it when you need reliable function calling and instruction adherence in a 24B parameter model with a 131k context.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "mistralai/mistral-small-3.1-24b-instruct": {
+    "bullets": "• Best for: Text-based reasoning and advanced multimodal tasks using a 24B parameter configuration.\n• When to use: Use this when you need an upgraded 24B variant for multimodal text reasoning within a 128k context window.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "mistralai/mistral-small-24b-instruct-2501": {
+    "bullets": "• Best for: Low-latency performance across common AI tasks using an Apache 2.0 licensed 24B parameter model.\n• When to use: Pick it when you want a fast, budget-friendly 24B model for standard text tasks where a 32k context is sufficient.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "mistralai/mistral-nemo": {
+    "bullets": "• Best for: Multilingual text generation and code assistance across English, French, German, Spanish, and Asian languages.\n• When to use: Choose this for multilingual projects when you need a highly cost-effective 12B model with a large 128k context length.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "moonshotai/kimi-k3.1-pro": {
+    "bullets": "• Best for: Long-horizon coding, 3D work, and advanced multimodal reasoning across an enormous 1M-token context window.\n• When to use: Pick this when tackling massive codebases that demand deep reasoning and huge context, despite higher output pricing.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "moonshotai/kimi-k3": {
+    "bullets": "• Best for: Complex coding, knowledge work, and long-horizon agentic workflows using a massive 2.8T parameter reasoning model.\n• When to use: Use this when you have complex, multi-file software projects that require extensive reasoning over a 1M-token context.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "moonshotai/kimi-k2.7-code": {
+    "bullets": "• Best for: End-to-end programming tasks and reliable code generation across long contexts using native mixture-of-experts.\n• When to use: Select this when you need a specialized coding reasoning model that handles 262k contexts for full-feature development.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "moonshotai/kimi-k2.6": {
+    "bullets": "• Best for: Long-horizon coding, UI/UX generation, and multi-agent orchestration across Python, Rust, and Go.\n• When to use: Choose this when building full applications with multi-agent setups that require advanced reasoning and a 262k context.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "moonshotai/kimi-k2.5": {
+    "bullets": "• Best for: Visual coding capabilities and self-directed agent swarm execution powered by native multimodality.\n• When to use: Pick this when your coding agent needs strong visual UI understanding and deep reasoning within a 262k context.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "morph/morph-v3-large": {
+    "bullets": "• Best for: Complex code edits and precise code transformations requiring high accuracy.\n• When to use: Pick it over faster alternatives when you need maximum accuracy for difficult code transformations.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "morph/morph-v3-fast": {
+    "bullets": "• Best for: Rapid code transformations and high-speed apply tasks.\n• When to use: Choose this when you prioritize generation speed over the slightly higher accuracy of the large model.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "motif-technologies/motif-3": {
+    "bullets": "• Best for: General-purpose multilingual reasoning in English and Korean.\n• When to use: Use it when you need a reasoning model with strong multilingual capabilities at a moderate price.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "nousresearch/hermes-4-405b": {
+    "bullets": "• Best for: Internal hybrid reasoning and complex problem-solving tasks.\n• When to use: Pick it when you need deep deliberative reasoning from a large-scale open-weight model.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "nvidia/nemotron-3.5-super-vl": {
+    "bullets": "• Best for: Multimodal tasks processing text, images, documents, GUI screenshots, and video.\n• When to use: Choose this when your agent workflows require processing visual assets alongside text at low cost.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "nvidia/nemotron-3.5-super-vl:free": {
+    "bullets": "• Best for: Free multimodal processing of text, images, documents, and videos.\n• When to use: Use this free variant when testing multimodal agent features without incurring API costs.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "nvidia/nemotron-3.5-lightning": {
+    "bullets": "• Best for: High-throughput agentic workloads and specialized tasks.\n• When to use: Pick it for cost-sensitive, high-frequency agent tasks needing fast execution and low pricing.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "nvidia/nemotron-3.5-lightning:free": {
+    "bullets": "• Best for: High-throughput agentic workloads without API costs.\n• When to use: Use this free option for running bulk or repetitive agent workloads on a strict zero-dollar budget.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "nvidia/nemotron-3-ultra-550b-a55b": {
+    "bullets": "• Best for: Frontier-reasoning and complex system orchestration.\n• When to use: Choose this when orchestrating intricate multi-step workflows that demand advanced reasoning capabilities.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "nvidia/nemotron-3-ultra-550b-a55b:free": {
+    "bullets": "• Best for: Free frontier reasoning and system orchestration tasks.\n• When to use: Pick this free version to leverage advanced orchestration and reasoning capabilities without spending money.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
+    "bullets": "• Best for: Multimodal perception and context sub-agent tasks using text, audio, image, and video.\n• When to use: Use this free sub-agent model when you need audio and multimodal inputs handled within enterprise agent systems.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "nvidia/nemotron-3-super-120b-a12b": {
+    "bullets": "• Best for: Complex multi-agent applications requiring compute efficiency and accuracy.\n• When to use: Pick it when balancing multi-agent complexity with budget constraints due to its low active parameter cost.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "nvidia/nemotron-3-nano-30b-a3b": {
+    "bullets": "• Best for: Building specialized agentic AI systems with high compute efficiency.\n• When to use: Choose this small MoE model when you need cost-effective, specialized agent execution.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-5.6-cyber": {
+    "bullets": "• Best for: Authorized vulnerability research, exploit validation, and cybersecurity testing.\n• When to use: Pick this specialized model exclusively when conducting authorized security analysis and defensive software auditing.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-6.1-terra-pro": {
+    "bullets": "• Best for: High-quality responses on complex tasks using pro reasoning mode.\n• When to use: Choose this when you face exceptionally difficult tasks and require maximum response quality despite higher costs.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-6.1-terra": {
+    "bullets": "• Best for: Everyday agentic work, general coding tasks, writing, and accurately understanding UI screenshots.\n• When to use: Pick this mid-tier model when you need strong screenshot comprehension and solid coding capabilities without paying flagship prices.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-6.1-sol-pro": {
+    "bullets": "• Best for: Delivering higher-quality responses on exceptionally complex programming and multi-step agent tasks using pro reasoning mode.\n• When to use: Use this when standard models struggle with intricate problems and you are willing to spend significantly more for precision.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-6.1-sol": {
+    "bullets": "• Best for: Agentic coding, computer use, and professional document-heavy development tasks.\n• When to use: Choose this when you need robust professional performance below the flagship tier for complex engineering workflows.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-6-luna-pro": {
+    "bullets": "• Best for: Higher-quality outputs on complex tasks using pro reasoning mode while maintaining a low cost profile.\n• When to use: Select this when you need enhanced reasoning on tough tasks on a tight budget.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-6-luna": {
+    "bullets": "• Best for: High-volume, latency-sensitive workloads like basic chat, text classification, and lightweight coding agent actions.\n• When to use: Choose this for fast, cost-efficient execution on simple tasks where deep reasoning is unnecessary.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-6-sol-pro": {
+    "bullets": "• Best for: Producing superior quality responses on demanding professional coding challenges using pro reasoning mode.\n• When to use: Pick this over standard Sol when facing exceptionally tricky logic errors, keeping in mind the increased cost.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-6-sol": {
+    "bullets": "• Best for: Demanding professional software development and agentic workflows requiring strong mid-to-high-end reasoning.\n• When to use: Use this cost-efficient high-end model when you need powerful performance for serious coding projects without opting for flagship pricing.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-6-astra": {
+    "bullets": "• Best for: Advanced software engineering, deep research, and long-horizon end-to-end development tasks.\n• When to use: Choose this flagship model when tackling massive, complex architectures that demand top-tier reasoning despite higher costs.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-6-astra-pro": {
+    "bullets": "• Best for: Maximum-quality output on the most advanced software engineering and deep research challenges via pro reasoning.\n• When to use: Deploy this when failure is not an option on massive tasks and cost is secondary to absolute response quality.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-5.6-luna-pro": {
+    "bullets": "• Best for: Enhanced reasoning quality on complex tasks within a lightweight model framework using pro mode.\n• When to use: Select this when you need better reasoning than standard Luna provides, accepting higher costs for pro features.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-5.6-luna": {
+    "bullets": "• Best for: High-volume, latency-sensitive tasks including basic chat, text classification, and lightweight coding agent workflows.\n• When to use: Pick this for economical, fast processing on simple tasks where advanced reasoning is not required.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-5.6-terra-pro": {
+    "bullets": "• Best for: Higher-quality responses on everyday coding and reasoning tasks using pro reasoning mode.\n• When to use: Use this when standard Terra results need an extra boost in precision for tricky intermediate coding problems.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-5.6-terra": {
+    "bullets": "• Best for: Balanced everyday coding, general reasoning, and standard agentic workflows.\n• When to use: Choose this balanced option when Luna is too weak and Sol is unnecessary for your day-to-day tasks.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-5.6-sol-pro": {
+    "bullets": "• Best for: Advanced problem-solving and highest-quality responses on complex codebases using pro reasoning mode.\n• When to use: Opt for this when solving deeply convoluted software bugs where maximum reasoning depth justifies the high cost.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-5.6-sol": {
+    "bullets": "• Best for: Complex reasoning, command-line operations, and multi-step software engineering tasks.\n• When to use: Select this flagship model when building complex features that require superior multi-step execution and robust coding logic.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-chat-latest": {
+    "bullets": "• Best for: General chat and rapid, low-latency instant interactions within the editor without deep reasoning requirements.\n• When to use: Pick it when you need a fast, standard ChatGPT experience and do not require specialized coding agent reasoning.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-5.5-pro": {
+    "bullets": "• Best for: Extremely complex, high-stakes workloads demanding maximum deep reasoning capabilities and high accuracy.\n• When to use: Choose it for critical architectural decisions when budget is unlimited and you require top-tier reasoning over a massive context.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-5.5": {
+    "bullets": "• Best for: Complex professional workloads requiring strong reasoning, high reliability, and improved token efficiency on difficult tasks.\n• When to use: Select it over pro versions when you want frontier-level reasoning across a large context window at a much lower price point.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-5.4-nano": {
+    "bullets": "• Best for: Speed-critical and high-volume tasks requiring minimal latency and low operating costs.\n• When to use: Use it when processing massive volumes of repetitive, low-complexity tasks where budget efficiency and speed are paramount.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-5.4-mini": {
+    "bullets": "• Best for: High-throughput workloads that need a balance of strong reasoning, coding performance, and faster execution speeds.\n• When to use: Pick it over nano when your coding tasks need slightly more robust reasoning while keeping operational costs very low.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-5.4-pro": {
+    "bullets": "• Best for: Advanced, high-stakes tasks requiring enhanced unified architecture reasoning across a large context window.\n• When to use: Select this premium-priced model only when you face the hardest software engineering challenges and need absolute maximum capability.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-5.4": {
+    "bullets": "• Best for: Unified coding and general development tasks requiring a 1M+ token context window and strong reasoning capabilities.\n• When to use: Choose it when you need massive context support and frontier-grade reasoning without paying pro-tier pricing.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-5.3-codex": {
+    "bullets": "• Best for: State-of-the-art agentic coding, combining specialized software engineering performance with broader professional knowledge.\n• When to use: Pick it for demanding multi-file coding agent sessions where you need top-tier software engineering execution and reasoning.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-5.2-codex": {
+    "bullets": "• Best for: Interactive development sessions and long, independent execution of complex software engineering workflows.\n• When to use: Use it when delegating multi-step coding tasks to an agent that requires dedicated software engineering optimizations.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-5.2-chat": {
+    "bullets": "• Best for: Low-latency conversational interactions while retaining strong general intelligence and adaptive selective thinking.\n• When to use: Pick it for quick conversational queries when you want fast responses and do not need a massive context window.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-5.2-pro": {
+    "bullets": "• Best for: Complex agentic coding and long-context performance requiring step-by-step reasoning.\n• When to use: Choose it when tackling intricate, long-context engineering challenges that justify a higher price tag for maximum step-by-step accuracy.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-5.2": {
+    "bullets": "• Best for: Strong agentic and long-context performance, using dynamic adaptive reasoning for fast response allocation.\n• When to use: Select it for general development and agent tasks when you need a balance of strong long-context handling and moderate pricing.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-5.1-codex-max": {
+    "bullets": "• Best for: Long-running, high-context software development tasks optimized through specialized agentic training.\n• When to use: Use it for extensive repository-wide agentic tasks where maintaining high context retention and coding focus is essential.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-5.1": {
+    "bullets": "• Best for: General-purpose reasoning, improved instruction adherence, and natural conversational interactions.\n• When to use: Pick it for general assistant workflows where strong instruction following matters more than specialized coding agent loops.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-5.1-codex": {
+    "bullets": "• Best for: Specialized software engineering and coding workflows for both interactive and independent task execution.\n• When to use: Choose it for standard coding agent tasks when you want a reliable, code-optimized model at an affordable price.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-5.1-codex-mini": {
+    "bullets": "• Best for: Faster coding and technical tasks utilizing a smaller, efficient version of the GPT-5.1-Codex reasoning model.\n• When to use: Choose this when you need faster, cost-effective coding support without deploying the full flagship model.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-oss-safeguard-20b": {
+    "bullets": "• Best for: Safety tasks like content classification, LLM filtering, and trust and safety operations.\n• When to use: Use this open-weight Mixture-of-Experts model when you need low-latency safety reasoning tasks locally or via API.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-5": {
+    "bullets": "• Best for: Complex tasks requiring advanced step-by-step reasoning, high code quality, accurate instruction following, and multimodal inputs.\n• When to use: Pick this flagship model for your hardest coding challenges where maximum accuracy and reasoning depth justify higher costs.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-5-mini": {
+    "bullets": "• Best for: Lighter-weight reasoning tasks requiring strong instruction following and safety features with lower latency and cost.\n• When to use: Use this when you want GPT-5 level instruction following on medium-complexity tasks while saving on budget.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-5-nano": {
+    "bullets": "• Best for: Developer tools, rapid interactions, and ultra-low latency environments needing fast automated responses.\n• When to use: Choose this smallest GPT-5 variant when response speed is your top priority for simpler tasks.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-oss-120b": {
+    "bullets": "• Best for: High-reasoning, agentic, and general-purpose production use cases with an open-weight architecture.\n• When to use: Pick this high-reasoning open-weight model for production agentic workflows where cost-effective MoE efficiency is desired.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-oss-20b": {
+    "bullets": "• Best for: General-purpose production use cases and efficient inference using an open-weight Apache 2.0 license model.\n• When to use: Use this smaller open-weight Mixture-of-Experts model when you need low-cost production deployment for standard tasks.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-4.1": {
+    "bullets": "• Best for: Advanced instruction following, real-world software engineering, and processing massive long-context codebases.\n• When to use: Choose this when working with a 1 million token context window for large software engineering projects.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-4.1-mini": {
+    "bullets": "• Best for: Mid-sized tasks requiring competitive performance, a massive context window, and lower latency.\n• When to use: Use this when you need a 1 million token context window but want to significantly reduce costs compared to flagship models.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-4.1-nano": {
+    "bullets": "• Best for: Low latency tasks requiring the 1 million token context window at the lowest price point in its series.\n• When to use: Pick this when speed and extreme economy are required for large-context code review or search tasks.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-4o-2024-11-20": {
+    "bullets": "• Best for: Natural, engaging creative writing, documentation generation, and handling uploaded files and images.\n• When to use: Choose this specific version when your coding workflow involves extensive documentation writing or natural language generation.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-4o-2024-08-06": {
+    "bullets": "• Best for: Structured outputs, returning valid JSON schemas, and processing multimodal inputs effectively.\n• When to use: Use this version when your agent requires reliable, strictly formatted JSON responses for tool use.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-4o-mini": {
+    "bullets": "• Best for: Affordable multimodal tasks supporting text and image inputs with high cost-efficiency.\n• When to use: Pick this advanced small model when you need quick, cheap image-and-text processing without full flagship pricing.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-4o-mini-2024-07-18": {
+    "bullets": "• Best for: Affordable multimodal interactions combining text and image inputs with fast, economical text outputs.\n• When to use: Use this dated snapshot when you need a reliable, highly affordable small model for standard agent chats.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-4o": {
+    "bullets": "• Best for: General multimodal software engineering tasks, image analysis, and maintaining high intelligence comparable to GPT-4 Turbo.\n• When to use: Choose this when you need a reliable, well-tested omni model for general coding and UI screenshot analysis.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "openai/gpt-4o-2024-05-13": {
+    "bullets": "• Best for: General software development tasks requiring reliable text and image inputs with strong general intelligence.\n• When to use: Pick this when you need standard GPT-4 Turbo intelligence levels with a 128k context window.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "particle-ai/particle-1": {
+    "bullets": "• Best for: Token-efficient agentic coding, terminal workflows, and codebase modifications.\n• When to use: Choose this when handling massive codebases with its 1M context window at a very low price.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "perceptron/perceptron-mk1.5": {
+    "bullets": "• Best for: Embodied reasoning tasks requiring text, image, video, and audio inputs with structured annotations.\n• When to use: Use this when your agent workflow involves multi-modal inputs like video or audio analysis.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "perceptron/perceptron-mk1": {
+    "bullets": "• Best for: High-quality vision-language tasks and video-based embodied reasoning queries.\n• When to use: Pick this when processing video and image inputs paired with natural language queries.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "perplexity/sonar-pro-search": {
+    "bullets": "• Best for: Deaper reasoning and analysis using advanced agentic search systems.\n• When to use: Choose this when your coding task requires multi-step web searches and deep analytical synthesis.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "perplexity/sonar-reasoning-pro": {
+    "bullets": "• Best for: Premier reasoning tasks leveraging Chain of Thought capabilities powered by DeepSeek R1.\n• When to use: Use this when you need intensive reasoning combined with Perplexity's search pricing and features.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "perplexity/sonar-pro": {
+    "bullets": "• Best for: Handling in-depth, multi-step queries with added extensibility for enterprise needs.\n• When to use: Pick this when you need a 200k context window for complex multi-step tasks requiring search capabilities.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "perplexity/sonar-deep-research": {
+    "bullets": "• Best for: Multi-step retrieval, autonomous reading, source evaluation, and research synthesis.\n• When to use: Choose this when conducting extensive literature or documentation research across complex topics.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "perplexity/sonar": {
+    "bullets": "• Best for: Lightweight, affordable, and fast question-and-answer features with source citations.\n• When to use: Use this when you need a fast, low-cost model for simple Q&A tasks with customized sources.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "prime-intellect/intellect-4:free": {
+    "bullets": "• Best for: Long-running agentic work using a recursive language model architecture.\n• When to use: Pick this free 1M-context model when you need cost-free, long-duration agentic coding assistance.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "prism-ml/ternary-bonsai-2-9b": {
+    "bullets": "• Best for: Conversational AI, compact reasoning, and tool use with efficient ternary-packed weights.\n• When to use: Choose this open-weight model when you need a compact assistant with a 262k context window.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "prism-ml/ternary-bonsai-2-27b": {
+    "bullets": "• Best for: Coding, mathematics, tool calling, and image understanding.\n• When to use: Pick this compressed open-weight model when you need a 27B coding assistant with a 262k context window.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "qwen/qwen3.8-max-prime": {
+    "bullets": "• Best for: High-throughput text, image, and video processing for demanding workflows.\n• When to use: Choose this when you require higher throughput capabilities and a 1M context window.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "qwen/qwen3.8-omni-flash": {
+    "bullets": "• Best for: Audio-video analysis, summarization, and native omni-modal agentic workflows.\n• When to use: Use this when your agent requires native audio and video understanding at an affordable price.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "qwen/qwen3.8-max-0902": {
+    "bullets": "• Best for: Massive mixture-of-experts reasoning across text, image, and video inputs.\n• When to use: Pick this updated snapshot when tackling complex multimodal reasoning tasks across a 1M context window.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "qwen/qwen3.8-flash": {
+    "bullets": "• Best for: Coding assistance, agentic workflows, and codebase analysis with text, image, and video inputs.\n• When to use: Choose this when you need an affordable multimodal reasoning model with a large 1M context window.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "qwen/qwen3.8-27b": {
+    "bullets": "• Best for: Long-running agent tasks, professional workflows, and multimodal coding using an open-weight dense vision-language model.\n• When to use: Choose this when you require an open-weight model with a 1M token context for complex multimodal tasks.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "qwen/qwen3.8-2.4t-a95b": {
+    "bullets": "• Best for: Advanced text-based reasoning and large-scale agent tasks using a sparse mixture-of-experts open-weight architecture.\n• When to use: Choose this when you need top-tier open-weight reasoning capability and have a budget for higher-priced API inference.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "qwen/qwen3.7-flash": {
+    "bullets": "• Best for: Multimodal agents, visual coding, and spatial understanding with text, image, and video inputs.\n• When to use: Choose this when you want an extremely low-cost reasoning model with a 1M token context window.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "qwen/qwen3.7-plus": {
+    "bullets": "• Best for: Cost-effective text and image coding tasks with upgraded reasoning capabilities.\n• When to use: Choose this when you need a balanced, moderately priced reasoning model supporting text and images.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "qwen/qwen3.7-max": {
+    "bullets": "• Best for: Agent-centric workloads and advanced programming with specialized strengths in coding tasks.\n• When to use: Choose this when you want the flagship Qwen3.7 model for heavy text-based agentic workloads despite higher costs.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "qwen/qwen3.5-plus-20260420": {
+    "bullets": "• Best for: Large-scale multimodal language tasks processing text, images, and video with a 1M context window.\n• When to use: Choose this when you need a multimodal reasoning model with a 1M token context at a moderate price.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "qwen/qwen3.6-flash": {
+    "bullets": "• Best for: Efficient multimodal reasoning across text, image, and video inputs within a 1M token context window.\n• When to use: Choose this when you need a fast, cost-effective multimodal model for medium-to-large codebase workflows.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "qwen/qwen3.6-35b-a3b": {
+    "bullets": "• Best for: Efficient multimodal coding and reasoning using an open-weight hybrid sparse mixture-of-experts architecture.\n• When to use: Choose this when you want an open-weight model that balances low-cost inference with active parameter routing.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "qwen/qwen3.6-27b": {
+    "bullets": "• Best for: Multimodal coding and reasoning tasks utilizing a dense 27-billion-parameter open-weight design.\n• When to use: Choose this when you need a dense open-weight model with vision capabilities for local or specialized deployment.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "qwen/qwen3.6-plus": {
+    "bullets": "• Best for: High-performance inference and scalable reasoning combining linear attention and sparse mixture-of-experts routing.\n• When to use: Choose this when you need strong scalability and high-performance inference over a 1M token context window.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "qwen/qwen3.5-9b": {
+    "bullets": "• Best for: Efficient reasoning, coding, and visual understanding in a compact 9B-parameter multimodal architecture.\n• When to use: Choose this when you need a lightweight, highly affordable open-weight model for standard coding tasks.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "qwen/qwen3.5-35b-a3b": {
+    "bullets": "• Best for: Native vision-language coding and reasoning tasks using high-efficiency sparse mixture-of-experts routing.\n• When to use: Choose this when you want an open-weight model offering high inference efficiency and low input costs.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "qwen/qwen3.5-27b": {
+    "bullets": "• Best for: Fast response times and balanced performance for multimodal coding using a dense architecture.\n• When to use: Choose this when you need a responsive open-weight dense model for integrated text and vision tasks.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "qwen/qwen3.5-122b-a10b": {
+    "bullets": "• Best for: Large-scale native vision-language tasks requiring higher inference efficiency via hybrid linear attention and sparse mixture-of-experts.\n• When to use: Choose this when you need a larger open-weight model with robust multimodal reasoning capabilities.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "qwen/qwen3.5-flash-02-23": {
+    "bullets": "• Best for: Efficient vision-language tasks and fast multimodal reasoning with an exceptionally large context window.\n• When to use: Pick it over other models when you need affordable, high-capacity context multimodal processing with reasoning capabilities.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "qwen/qwen3.5-plus-02-15": {
+    "bullets": "• Best for: Advanced multimodal reasoning and complex hybrid-architecture tasks across video, image, and text inputs.\n• When to use: Choose it when you require higher-tier multimodal intelligence and have the budget for increased pricing.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "qwen/qwen3.5-397b-a17b": {
+    "bullets": "• Best for: Heavy-duty vision-language processing and high-accuracy open-weight reasoning tasks over massive architectures.\n• When to use: Select it when you need a powerful open-weight reasoning model with a solid context size and cached input pricing.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "qwen/qwen3-coder-next": {
+    "bullets": "• Best for: Local development workflows and efficient coding agent tasks using a sparse MoE design.\n• When to use: Pick it for low-cost, fast coding assistance when you need a lightweight open-weight coder with broad context.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "qwen/qwen3-vl-8b-instruct": {
+    "bullets": "• Best for: High-fidelity multimodal understanding and reasoning across text, images, and long-horizon video inputs.\n• When to use: Use it when working on multimodal tasks requiring strong visual instruction-following at a moderate price point.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "qwen/qwen3-vl-30b-a3b-instruct": {
+    "bullets": "• Best for: Unifying strong text generation with precise visual understanding for images and videos.\n• When to use: Pick it for general multimodal tasks when you need balanced performance and cost-effective instruction-following.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "qwen/qwen3-vl-235b-a22b-instruct": {
+    "bullets": "• Best for: General vision-language use cases like document parsing, VQA, and chart or table interpretation.\n• When to use: Choose it when handling complex multimodal documentation that benefits from a large parameter open-weight model.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "qwen/qwen3-coder-flash": {
+    "bullets": "• Best for: Autonomous programming via tool calling and fast, cost-efficient coding agent execution.\n• When to use: Pick it over alternatives when you need a massive million-token context window specifically optimized for rapid coding tasks.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "qwen/qwen3-next-80b-a3b-instruct": {
+    "bullets": "• Best for: Fast, stable chat responses without thinking traces across complex code generation and knowledge QA.\n• When to use: Use it when you want rapid, non-thinking instruction-tuned outputs across a large context window.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "qwen/qwen3-coder-30b-a3b-instruct": {
+    "bullets": "• Best for: Advanced code generation, repository-scale understanding, and agentic tool use.\n• When to use: Pick it for repository-level coding tasks when you need an efficient MoE architecture without reasoning overhead.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "qwen/qwen3-30b-a3b-instruct-2507": {
+    "bullets": "• Best for: High-quality instruction following, multilingual understanding, and non-thinking text generation.\n• When to use: Choose it for general coding or chat tasks when you want cheap, fast inference with an active parameter setup.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "qwen/qwen3-coder": {
+    "bullets": "• Best for: Agentic coding tasks like function calling, tool use, and long-context reasoning over codebases.\n• When to use: Select it when you need a massive code-generation MoE model optimized specifically for complex developer workflows.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "qwen/qwen3-235b-a22b-2507": {
+    "bullets": "• Best for: Multilingual, instruction-tuned general-purpose text generation and complex prompt following.\n• When to use: Pick it when you need a large mixture-of-experts model for broad text tasks at a low price point.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "qwen/qwen3-30b-a3b": {
+    "bullets": "• Best for: Advanced reasoning, multilingual support, and complex agent tasks using a hybrid architecture.\n• When to use: Use it when you need dedicated reasoning capabilities within a smaller context window constraint.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "qwen/qwen3-14b": {
+    "bullets": "• Best for: Complex reasoning and efficient dialogue with seamless switching into a thinking mode.\n• When to use: Pick it when you need a dense, cost-effective reasoning model for smaller context requirements.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "qwen/qwen3-32b": {
+    "bullets": "• Best for: Complex coding reasoning and efficient dialogue with seamless switching to a thinking mode.\n• When to use: Choose this when you need a reasoning model with a large 131K context window at low pricing.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "qwen/qwen2.5-vl-72b-instruct": {
+    "bullets": "• Best for: Analyzing texts, charts, icons, graphics, and layouts within images alongside common object recognition.\n• When to use: Pick this over text-only models when your coding workflow requires processing visual inputs like UI mockups or diagrams.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "qwen/qwen-plus": {
+    "bullets": "• Best for: General chat, balanced performance, speed, and cost combinations across extensive tasks.\n• When to use: Use this when you need a massive 1M context window with a great balance of speed and cost.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "qwen/qwen-2.5-coder-32b-instruct": {
+    "bullets": "• Best for: Advanced code generation and code reasoning improvements tailored specifically for software development tasks.\n• When to use: Select this model when you want dedicated code-specific improvements within a standard 32K context window.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "qwen/qwen-2.5-72b-instruct": {
+    "bullets": "• Best for: General knowledge retrieval and significantly improved capabilities in coding and text generation.\n• When to use: Pick this when you need a powerful 72B parameter instruction model for standard coding tasks within a 32K context.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "recursive/flint-v1.1:free": {
+    "bullets": "• Best for: Agentic coding, multi-turn tool use, and reasoning using a mixture-of-experts open-weight architecture.\n• When to use: Choose this free model when you want zero-cost multi-turn tool use and a large 262K context window.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "reflection/beam-1.0-501b-a23b": {
+    "bullets": "• Best for: Long-horizon agentic workflows and advanced reasoning using a sparse mixture-of-experts architecture.\n• When to use: Pick this when working on massive codebases requiring a 1M+ context window and deep reasoning capabilities.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "rekaai/reka-edge": {
+    "bullets": "• Best for: Efficient multimodal image, video, and text understanding with industry-leading performance.\n• When to use: Select this low-cost 7B model when you need fast multimodal processing within a compact 16K context.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "rekaai/reka-flash-3": {
+    "bullets": "• Best for: General chat, coding tasks, instruction-following, and function calling.\n• When to use: Use this 21B model when you need reliable instruction-following and function calling across a 64K context.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "relace/relace-search": {
+    "bullets": "• Best for: Agentic codebase exploration using parallel view_file and grep tools to find relevant files.\n• When to use: Pick this instead of standard RAG when you need an agent to autonomously explore large 256K codebases.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "relace/relace-apply-3": {
+    "bullets": "• Best for: Specialized code patching that merges AI-suggested edits straight into source files.\n• When to use: Choose this when you need to accurately apply code updates generated by other LLMs directly into your project files.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "ricursiveai/ripple-65b-preview": {
+    "bullets": "• Best for: Native tool calling and complex coding tasks using a 65B parameter model served in BF16.\n• When to use: Use this when you require native tool integration and a 131K context window for agentic workflows.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "sakana/fugu-ultra-v2": {
+    "bullets": "• Best for: High-performance multi-agent orchestration tasks handling text, images, and files.\n• When to use: Pick this premium multi-agent system when maximum performance on complex workflows justifies higher pricing.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "sakana/fugu-max": {
+    "bullets": "• Best for: Cost-performance optimized multi-agent orchestration across text, image, and file inputs.\n• When to use: Choose this when you want Fugu multi-agent routing capabilities at a better price point than the ultra tier.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "sakana/sakana-namazu": {
+    "bullets": "• Best for: Japanese instruction following and Japanese business context reasoning.\n• When to use: Select this specialized model when your development tasks involve Japanese language documentation and requirements.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "sakana/fugu-ultra": {
+    "bullets": "• Best for: Multi-agent orchestration and complex software engineering tasks requiring advanced reasoning and a massive 1,000,000 token context window.\n• When to use: Use when you need a powerful reasoning model for large codebases and are willing to pay higher pricing for advanced multi-agent capabilities.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "sao10k/l3-lunaris-8b": {
+    "bullets": "• Best for: General-purpose logic tasks, light coding assistance, and balanced reasoning using a lightweight 8B parameter architecture.\n• When to use: Use when you need an extremely low-cost general model and your task fits well within a compact 8,192 token context window.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "scaledown/toolcall-fast:free": {
+    "bullets": "• Best for: Low-latency tool execution and constrained decoding where the model must strictly output valid tool calls up to 100k tokens.\n• When to use: Use when you want a completely free tool-use model with minimized latency for structured agent workflows.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "scaledown/toolcall:free": {
+    "bullets": "• Best for: Strict constrained decoding for tool-based agent workflows, ensuring the model never generates conversational text and only returns tool payloads.\n• When to use: Use when you need a free, large-context tool-use model across a 1,000,000 token window without any extra text generation.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "scaledown/summarize": {
+    "bullets": "• Best for: Abstractive summarization of long documents, text, and files into fluent, faithful rewrites across a 1,000,000 token context.\n• When to use: Use when you need to condense large multi-modal context inputs into concise summaries at a very low cost.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "scaledown/extract": {
+    "bullets": "• Best for: Description-driven entity extraction from text, images, and files based on plain English field descriptions.\n• When to use: Use when you need to extract custom data fields from massive documents using a 1,000,000 token context window at low cost.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "stepfun/step-3.7-flash": {
+    "bullets": "• Best for: Multimodal coding and reasoning tasks involving native image and video understanding within a 256k context window.\n• When to use: Use when you need an efficient, high-performance reasoning model with native visual understanding at modest input pricing.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "tencent/hy-mt2-1.8b": {
+    "bullets": "• Best for: Compact, specialized translation across 33 language pairs and multiple Chinese dialects.\n• When to use: Use when you require ultra-cheap, lightweight translation tasks within an 8,192 token limit.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "tencent/hy-mt2-30b-a3b": {
+    "bullets": "• Best for: Flagship translation workflows supporting structured, contextual, glossary-based, and style-guided localization across numerous languages.\n• When to use: Use when you need Tencent's highest quality translation model for complex multilingual code localization and text handling.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "tencent/hy-mt2-7b": {
+    "bullets": "• Best for: Mid-sized translation workflows supporting 33 language pairs and specialized Chinese dialects with style-guided options.\n• When to use: Use when you need a balanced 7B parameter translation model that offers better capacity than the 1.8B variant.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "thedrummer/cydonia-24b-v4.1": {
+    "bullets": "• Best for: Creative writing, prompt adherence, and uncensored tasks leveraging a 131k context window and solid recall.\n• When to use: Use when you need an uncensored, intelligent Mistral Small-based model with a large context for creative generation.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "thedrummer/skyfall-36b-v2": {
+    "bullets": "• Best for: Nuanced writing, coherent storytelling, and enhanced creative generation based on Mistral Small 2501.\n• When to use: Use when you need improved narrative creativity and roleplay performance within a 32,768 token context window.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "thedrummer/unslopnemo-12b": {
+    "bullets": "• Best for: Adventure writing and role-play scenarios utilizing a massive 1,024,000 token context window.\n• When to use: Use when you need a massive context window for long-form narrative tasks and interactive scenarios.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "thinkingmachines/inkling-small": {
+    "bullets": "• Best for: Efficient multimodal reasoning, coding, and tool-use assistance using a 12B active parameter mixture-of-experts architecture.\n• When to use: Use when you want open-weight reasoning capabilities across a 524k context window with lower resource overhead.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "thinkingmachines/inkling": {
+    "bullets": "• Best for: General-purpose reasoning, complex coding, and advanced agentic tool-use systems backed by a massive 1,048,576 token context.\n• When to use: Use when you need a top-tier open-weight reasoning model for large, complex agentic workflows and extensive codebases.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "tngtech/deepseek-r1t2-chimera": {
+    "bullets": "• Best for: Complex text generation tasks using an open-weight mixture-of-experts model assembled from advanced checkpoints.\n• When to use: Choose this when you need an open-weight reasoning model with a 131K context window at a low input cost.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "upstage/solar-pro4": {
+    "bullets": "• Best for: Long-horizon agentic workflows and document-intensive tasks leveraging a massive 524K context window.\n• When to use: Choose this when you require an extremely cost-efficient reasoning model for large context requirements.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "writer/palmyra-x5": {
+    "bullets": "• Best for: Enterprise AI agent scaling and building with industry-leading speed across a 1 million token context window.\n• When to use: Choose this when you need high-speed execution for massive context workloads without requiring a reasoning model.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "x-ai/grok-4.7": {
+    "bullets": "• Best for: Long-running software engineering tasks, verifying its own work, and advanced coding agents.\n• When to use: Choose this when tackling complex coding tasks that demand rigorous self-verification and a 500K context.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "x-ai/grok-4.6": {
+    "bullets": "• Best for: Frontier performance on coding, knowledge work, and STEM applications.\n• When to use: Choose this as a robust reasoning alternative when working on multi-modal tasks requiring strong STEM capabilities.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "x-ai/grok-4.5": {
+    "bullets": "• Best for: Delivering frontier performance specifically tailored for coding, STEM, and general knowledge work.\n• When to use: Choose this when you need dependable reasoning capabilities across standard coding and knowledge tasks.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "x-ai/grok-4.3": {
+    "bullets": "• Best for: Agentic workflows and instruction-following tasks requiring high factual accuracy and image processing.\n• When to use: Choose this when handling instructions that need precise factual grounding over a 1M token context window.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "x-ai/grok-4.20-multi-agent": {
+    "bullets": "• Best for: Collaborative, multi-agent workflows executing deep research and coordinated tool use in parallel.\n• When to use: Choose this when deploying multiple agents simultaneously across a massive 2M context window.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "x-ai/grok-4.20": {
+    "bullets": "• Best for: Industry-leading speed, strict prompt adherence, and extremely low hallucination rates during tool calling.\n• When to use: Choose this when precision and strict prompt compliance are critical for agentic tasks.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "xiaomi/mimo-v2.6-pro-ultraspeed": {
+    "bullets": "• Best for: Extremely fast execution of demanding multimodal tasks using Xiaomi's flagship foundation model.\n• When to use: Choose this when you need the top-tier quality of MiMo-V2.6-Pro delivered at roughly 10x speed.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "xiaomi/mimo-v2.6-flash": {
+    "bullets": "• Best for: Open-source mixture-of-experts multimodal reasoning across text, image, video, and audio inputs.\n• When to use: Choose this when you want a low-cost, open-source reasoning model with a 1M token context.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "xiaomi/mimo-v2.6-pro": {
+    "bullets": "• Best for: Pushing the capability ceiling for demanding open-weight multimodal and reasoning tasks at scale.\n• When to use: Choose this when you need a powerful, open-weight flagship model for complex multimodal workloads.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "z-ai/glm-5.3-flashx-legal": {
+    "bullets": "• Best for: Legal-domain text, image, and video processing using specialized mid-training and reinforcement.\n• When to use: Choose this specifically when your coding or agentic workflow involves legal document analysis.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "z-ai/glm-5.3-prime": {
+    "bullets": "• Best for: High-speed text reasoning with accelerated output throughput up to twice as fast.\n• When to use: Choose this when you need rapid text generation and reasoning across a 1M token context.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "z-ai/glm-5.3-flashx": {
+    "bullets": "• Best for: Ultra-fast multimodal processing with inference speeds reaching up to 200 tokens per second.\n• When to use: Choose this when low-latency multimodal reasoning is required over an extensive context window.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "z-ai/glm-5.3-flash": {
+    "bullets": "• Best for: Efficient coding and long-horizon agent tasks using a native multimodal architecture with a 1M-token context window.\n• When to use: Choose this model for cost-effective long-context tasks, given its low pricing and support for text, image, and video inputs.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "z-ai/glm-5.3": {
+    "bullets": "• Best for: Complex software engineering and long-horizon agent tasks with a 1M-token context window.\n• When to use: Pick this model when you need extensive context handling and powerful reasoning capabilities for complex engineering work at a low cost.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "z-ai/glm-5.3:free": {
+    "bullets": "• Best for: Complex software engineering and long-horizon agent tasks with a 1M-token context window.\n• When to use: Choose this free variant when you want zero input and output token costs while utilizing a large-scale reasoning model.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "z-ai/glm-5.2": {
+    "bullets": "• Best for: Long-horizon agent workflows and project-level software engineering using a 1M-token context window.\n• When to use: Use this model when tackling large codebases requiring deep reasoning, though it has higher output pricing than flash variants.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "z-ai/glm-5.1": {
+    "bullets": "• Best for: Independent and continuous coding tasks with significant gains in handling long-horizon workflows.\n• When to use: Select this when you need continuous execution over a 200K context window, keeping in mind its higher price tier.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "z-ai/glm-5v-turbo": {
+    "bullets": "• Best for: Vision-based coding, agent-driven tasks, and long-horizon planning with native multi-modal inputs.\n• When to use: Choose this proprietary model when your agent workflow strictly requires processing image, video, and text inputs together.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "z-ai/glm-5": {
+    "bullets": "• Best for: Complex systems design and production-grade performance on large-scale programming tasks.\n• When to use: Pick this flagship open-source model when building robust systems that demand expert-level reasoning across a 200K context.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "z-ai/glm-4.7-flash": {
+    "bullets": "• Best for: Agentic coding use cases that balance performance and efficiency with a 131K context window.\n• When to use: Use this model when you need an affordable 30B-class option optimized for task planning and coding.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "z-ai/glm-4.7": {
+    "bullets": "• Best for: Enhanced programming capabilities and stable multi-step reasoning for complex agent tasks.\n• When to use: Choose this flagship model when executing multi-step workflows that require high execution stability over a 202K context.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "z-ai/glm-4.6v": {
+    "bullets": "• Best for: High-fidelity visual understanding and long-context reasoning across images, documents, and mixed media.\n• When to use: Pick this multimodal model when your coding tasks involve analyzing complex page layouts and visual assets within a 128K context.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "z-ai/glm-4.6": {
+    "bullets": "• Best for: Handling complex programming tasks using an expanded 200K context window.\n• When to use: Select this model when you need a larger context than older variants to process extensive codebases.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "z-ai/glm-4.5-air": {
+    "bullets": "• Best for: Agent-centric applications using a lightweight Mixture-of-Experts architecture.\n• When to use: Choose this compact variant when you want a balance of agent performance and lower resource overhead with a 131K context.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  },
+  "deepseek/deepseek-chat-v3.1": {
+    "bullets": "• Best for: Handling complex coding tasks requiring both rapid execution and deep reasoning through flexible thinking and non-thinking modes.\n• When to use: Choose this when you need an affordable, massive context model with hybrid reasoning capabilities for large-scale codebases.",
+    "model": "gemini-flash-lite-latest",
+    "generated": "2026-12-20"
+  }
+}
